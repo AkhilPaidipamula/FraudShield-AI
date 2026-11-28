@@ -1,0 +1,9 @@
+# Five-minute recruiter demonstration
+
+1. **Show the model first.** Open Model performance. Point to the four confusion matrix cells. Say that 39 of 52 frauds were detected and that 38 legitimate payments entered the review queue. Explain why accuracy alone hides the trade-off.
+2. **Show an individual decision.** Open Single detection, select Fraud sample, then Analyze transaction. Read the transaction ID, risk score, cutoff, suggestion and recorded outcome. Expand the waterfall to show how evidence accumulates from the base output. A sample’s fraud label does not guarantee that the model will flag it.
+3. **Demonstrate a real miss.** Open Testing laboratory. Select false_negative, run the test and show the actual-versus-predicted record. Its ID is HOLD-003273. The model gave the 2.47 transaction a score below the cutoff. Repeat with false_positive to show a legitimate payment sent for review.
+4. **Verify batch inference.** Upload data/demo/inputs/mixed_test.csv in Batch detection. Show 100 scored rows, six flags and 96 correct predictions. Download the CSV and compare by transaction_id with data/demo/ground_truth/mixed_test.csv. The curated mix has a much higher fraud rate than the official test population.
+5. **Close with reproducibility.** Open history and retrieve an explanation by prediction ID. Download the PDF. Show the source fingerprint, chronological splits, validation comparison and saved artifacts. If time permits, run bulk_test in the laboratory and inspect the monitoring screen. A shift in incoming data is a signal for review, not a new accuracy measurement.
+
+For a read-only walkthrough, create an administrator locally, register a second account, then assign the second account Viewer in Administration. Sign in again as that viewer to see the restricted navigation.

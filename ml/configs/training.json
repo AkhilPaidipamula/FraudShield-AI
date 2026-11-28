@@ -1,0 +1,10 @@
+{
+  "seed": 41,
+  "cv_folds": 2,
+  "cv_trials": 3,
+  "cv_training_fraction": 0.4,
+  "train": 0.7,
+  "validation": 0.15,
+  "test": 0.15,
+  "validation_selection_fraction": 0.6
+}
